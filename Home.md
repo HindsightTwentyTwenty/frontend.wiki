@@ -1,1 +1,1 @@
-Welcome to the frontend wiki!
+Welcome to hindsite! hindsite is a chrome extension designed to help users better manage and understand their history. hindsite allows users to: quickly categorize sites with user-specific labels, search the full site text of the pages they visit, and see snapshots of what the pages looked like the last time they visited them. 
