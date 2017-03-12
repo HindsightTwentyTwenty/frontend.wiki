@@ -9,3 +9,8 @@ https://momentjs.com/docs/
 slider:
 https://ant.design/components/slider/
 
+tooltip: 
+https://github.com/wwayne/react-tooltip
+
+select:
+https://github.com/JedWatson/react-select
